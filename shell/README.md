@@ -16,13 +16,13 @@ mise use -g yt-dlp@latest
 
 
 ## 使い方
-- 格納したファイルを、shellディレクトリごとHOMEにダウンロードする
-- ~/.bashrc に、以下の内容を記述する
-
+セットアップスクリプトを実行する
 ```shell
-# カスタムシェル関数群の読み込み
-for f in "$HOME"/shell/*.sh; do
-  [ -r "$f" ] && . "$f"
-done
+curl -fsSL https://raw.githubusercontent.com/kawamori0323/kawamori0323/main/shell/init/setup.sh | bash
 ```
-書き終えたら読み込んでおくこと ```source ~/.bashrc```
+セットアップしたら読み込み直しておくこと ```source ~/.bashrc```
+
+> スクリプト内でやっていることは以下の通り
+> - リポジトリ内のファイルを、shellディレクトリごとHOMEにダウンロードする
+> - ~/.bashrc から読み込むようにする
+
