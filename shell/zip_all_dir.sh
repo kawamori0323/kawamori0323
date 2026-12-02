@@ -58,11 +58,10 @@ zipall() {
         continue
       fi
 
-      # 最初は安全のため echo 付きで確認し、問題なければ echo を外す
       if [ "$keep" -eq 1 ]; then
-        echo "zip -r -- \"$zip_name\" \"$name\""
+        zip -r -- "$zip_name" "$name"
       else
-        echo "zip -r -- \"$zip_name\" \"$name\" && rm -rf -- \"$name\""
+        zip -r -- "$zip_name" "$name" && rm -rf -- "$name"
       fi
     done
   )

@@ -21,7 +21,7 @@ renum() {
         num=$(printf '%s' "$item" | tr -cd '0-9')
         if [ -n "$num" ]; then
           new=$(printf '%02d' "$((10#$num))")
-          [ "$item" != "$new" ] && echo mv -i -- "$item" "$new"
+          [ "$item" != "$new" ] && mv -i -- "$item" "$new"
         fi
       elif [ -f "$item" ] && [[ "${item,,}" == *.zip ]]; then
         base="${item%.*}"
@@ -29,7 +29,7 @@ renum() {
         num=$(printf '%s' "$base" | tr -cd '0-9')
         if [ -n "$num" ]; then
           new=$(printf '%02d.%s' "$((10#$num))" "$ext")
-          [ "$item" != "$new" ] && echo mv -i -- "$item" "$new"
+          [ "$item" != "$new" ] && mv -i -- "$item" "$new"
         fi
       fi
     done
