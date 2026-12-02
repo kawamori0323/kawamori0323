@@ -59,9 +59,9 @@ zipall() {
       fi
 
       if [ "$keep" -eq 1 ]; then
-        zip -r -- "$zip_name" "$name"
+        zip -r "$zip_name" -- "$name"
       else
-        zip -r -- "$zip_name" "$name" && rm -rf -- "$name"
+        zip -r "$zip_name" -- "$name" && rm -rf -- "$name"
       fi
     done
   )
