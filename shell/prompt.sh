@@ -42,5 +42,4 @@ set_prompt() {
   fi
 }
 PROMPT_COMMAND=set_prompt
-```
 
