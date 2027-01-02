@@ -13,7 +13,7 @@ Webブラウザから利用できるクラウドメモアプリ。スマート�
 | :--- | :--- |
 | **システム構成** | マルチプロジェクト構成（Base環境基盤 / Goバックエンド / Reactフロントエンド） |
 | **バックエンド** | **Go**, **Gin**, **Clean Architecture**（Domain / Usecase / Handler / Adapter / Middleware） |
-| **フロントエンド** | **TypeScript**, **React**, **Next.js(AppRouter)**（主にトークン認証管理）, **Tiptap**（リッチテキストエディタ） |
+| **フロントエンド** | **TypeScript**, **React**, **Next.js(AppRouter)**（主にトークン認証管理）, **Tiptap**（リッチテキストエディタ）, **Jspreadsheet CE**（スプレッドシート） |
 | **認証・認可** | **Amazon Cognito**（User Pools / JWTトークン検証・認可） |
 | **クラウド・DB** | **AWS**（Lambda Function URL, DynamoDB） |
 | **IaC・開発基盤** | **Terraform** (インフラ完全コード化), **mise**, **GitHub Codespaces**, Dev Containers |
